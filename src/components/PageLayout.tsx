@@ -52,14 +52,13 @@ const Breadcrumbs = styled.strong`
 
 type Props = React.PropsWithChildren<{
   title: string;
-  lang?: 'en' | 'ru';
 }>;
 
+const name = 'Данакт';
+
 export const PageLayout = (props: Props) => {
-  const lang = props.lang ?? 'ru';
-  const name = lang === 'en' ? 'Danakt' : 'Данакт';
   const router = useRouter();
-  const ogImage = `https://motif.imgix.com/i?url=https://danakt.com${router.route}&image_url=null&color=ffffff&logo_url=&logo_alignment=bottom%2Cright&text_alignment=middle%2Ccenter&logo_padding=0&font_family=Charter&text_color=000`;
+  const url = `https://danakt.com${router.pathname === '/' ? '' : router.pathname}`;
 
   return (
     <>
@@ -69,22 +68,12 @@ export const PageLayout = (props: Props) => {
         <link rel="icon" type="image/png" href="/favicon.png" />
 
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css?family=PT+Serif:400,400i,700&display=swap&subset=cyrillic"
-        />
+        <link rel="canonical" href={url} />
 
-        {/* Open Graph */}
-        <meta name="og:title" content={props.title} />
-        <meta name="og:url" content="https://danakt.com" />
-        <meta name="og:type" content="website" />
-        <meta name="og:image" content={ogImage}></meta>
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:description" content="" />
-        <meta name="twitter:site" content="@danakt_frost" />
-        <meta name="twitter:image:src" content={ogImage} />
+        <meta property="og:title" content={props.title} />
+        <meta property="og:url" content={url} />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="ru_RU" />
       </Head>
 
       <Script src="/metrika.js" strategy="afterInteractive" />
