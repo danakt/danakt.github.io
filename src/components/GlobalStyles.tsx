@@ -1,4 +1,13 @@
 import { createGlobalStyle } from 'styled-components';
+import { PT_Serif } from 'next/font/google';
+
+const ptSerif = PT_Serif({
+  weight: ['400', '700'],
+  style: ['normal', 'italic'],
+  subsets: ['cyrillic'],
+  display: 'swap',
+  fallback: ['Times', 'serif'],
+});
 
 const reset = `
   /* stylelint-disable */
@@ -68,7 +77,7 @@ export const GlobalStyles = createGlobalStyle`
     padding: 0 30px;
     margin: 0 auto;
 
-    font-family: 'PT Serif', Times, serif;
+    font-family: ${ptSerif.style.fontFamily};
     font-size: 20px;
     line-height: 1.5;
     font-style: normal;

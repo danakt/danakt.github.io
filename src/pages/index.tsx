@@ -5,7 +5,7 @@ import { Heading } from '../components/Heading';
 
 export default function Index() {
   return (
-    <PageLayout lang="ru" title="Да это же Данакт">
+    <PageLayout title="Да это же Данакт">
       <Heading>Привет!</Heading>
 
       <WithAside aside={<AsidePicture src="/me2016.jpg" description="Это я в 2016" />}>
