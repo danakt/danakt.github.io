@@ -13,6 +13,7 @@ const name = 'Данакт';
 export const PageLayout = (props: Props) => {
   const router = useRouter();
   const url = `https://danakt.com${router.pathname === '/' ? '' : router.pathname}`;
+  const ogImage = `https://danakt.com/og/${router.pathname === '/' ? 'index' : router.pathname.slice(1)}.png`;
 
   return (
     <>
@@ -28,6 +29,12 @@ export const PageLayout = (props: Props) => {
         <meta property="og:url" content={url} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="ru_RU" />
+        <meta property="og:site_name" content={name} />
+        <meta property="og:image" content={ogImage} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={props.title} />
+        <meta name="twitter:card" content="summary_large_image" />
       </Head>
 
       <Script src="/metrika.js" strategy="afterInteractive" />

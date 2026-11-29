@@ -4,7 +4,7 @@
   "description": "danakt.com website",
   "scripts": {
     "dev": "next dev",
-    "build": "next build"
+    "build": "next build && node scripts/og.mjs"
   },
   "repository": {
     "type": "git",
@@ -13,9 +13,12 @@
   "author": "Danakt Saushkin",
   "license": "MIT",
   "devDependencies": {
+    "@fontsource/arimo": "^5",
+    "@resvg/resvg-js": "^2.6.2",
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "satori": "^0.63.2",
     "typescript": "~5.9.3"
   },
   "dependencies": {
