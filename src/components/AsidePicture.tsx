@@ -7,8 +7,7 @@ const Wrapper = styled.div`
 `;
 
 export const ImageWrapper = styled.div`
-  img,
-  video {
+  img {
     display: block;
     width: 130px;
     margin-bottom: 11px;
@@ -16,20 +15,6 @@ export const ImageWrapper = styled.div`
     @media (max-width: 1150px) {
       margin-bottom: auto;
       width: 100px;
-    }
-  }
-
-  img.with-video {
-    display: none;
-
-    @media (max-width: 1150px) {
-      display: block;
-    }
-  }
-
-  video {
-    @media (max-width: 1150px) {
-      display: none;
     }
   }
 `;
@@ -44,28 +29,18 @@ export const Text = styled.div`
 type Props = {
   src: string;
   description?: string;
-  videoSrc?: string;
-  videoType?: string;
 };
 
 export const AsidePicture = (props: Props) => (
   <Wrapper>
-    <>
-      <a href={props.videoSrc ?? props.src}>
-        <ImageWrapper>
-          <img className={props.videoSrc != null ? 'with-video' : ''} src={props.src} alt={props.description} />
+    <a href={props.src}>
+      <ImageWrapper>
+        <img src={props.src} alt={props.description} />
+      </ImageWrapper>
+    </a>
 
-          {props.videoSrc != null && (
-            <video preload="auto" autoPlay loop muted poster={props.src}>
-              <source src={props.videoSrc} type={props.videoType} />
-            </video>
-          )}
-        </ImageWrapper>
-      </a>
-
-      <Text>
-        <em>{props.description}</em>
-      </Text>
-    </>
+    <Text>
+      <em>{props.description}</em>
+    </Text>
   </Wrapper>
 );

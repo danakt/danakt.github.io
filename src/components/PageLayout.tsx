@@ -3,8 +3,6 @@ import Link from 'next/link';
 import Head from 'next/head';
 import { GlobalStyles } from './GlobalStyles';
 import styled from 'styled-components';
-// import { Navigation } from './Navigation';
-import { LinkDesc } from '../types/linkDesc';
 import Script from 'next/script';
 
 const Body = styled.div`
@@ -55,7 +53,6 @@ const Breadcrumbs = styled.strong`
 type Props = React.PropsWithChildren<{
   title: string;
   lang?: 'en' | 'ru';
-  navigation?: LinkDesc[];
 }>;
 
 export const PageLayout = (props: Props) => {
@@ -116,8 +113,6 @@ export const PageLayout = (props: Props) => {
               </>
             )}
           </Breadcrumbs>
-
-          {/* {props.navigation && <Navigation links={props.navigation} />} */}
         </Header>
 
         <Main>
