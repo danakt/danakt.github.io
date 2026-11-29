@@ -1,0 +1,25 @@
+@media (max-width: 1150px) {
+  .wrapper {
+    display: flex;
+  }
+}
+
+.image {
+  display: block;
+  width: 130px;
+  margin-bottom: 11px;
+}
+
+@media (max-width: 1150px) {
+  .image {
+    margin-bottom: auto;
+    width: 100px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .text {
+    padding: 5px 0;
+    margin-left: 12px;
+  }
+}
