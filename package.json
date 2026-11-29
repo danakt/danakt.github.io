@@ -8,9 +8,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/danakt/danakt.com"
+    "url": "git+https://github.com/danakt/danakt.github.io.git"
   },
-  "author": "Danakt Frost",
+  "author": "Danakt Saushkin",
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^22",
