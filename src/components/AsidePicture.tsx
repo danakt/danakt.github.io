@@ -1,30 +1,4 @@
-import styled from 'styled-components';
-
-const Wrapper = styled.div`
-  @media (max-width: 1150px) {
-    display: flex;
-  }
-`;
-
-export const ImageWrapper = styled.div`
-  img {
-    display: block;
-    width: 130px;
-    margin-bottom: 11px;
-
-    @media (max-width: 1150px) {
-      margin-bottom: auto;
-      width: 100px;
-    }
-  }
-`;
-
-export const Text = styled.div`
-  @media (max-width: 1150px) {
-    padding: 5px 0;
-    margin-left: 12px;
-  }
-`;
+import styles from './AsidePicture.module.css';
 
 type Props = {
   src: string;
@@ -32,15 +6,15 @@ type Props = {
 };
 
 export const AsidePicture = (props: Props) => (
-  <Wrapper>
+  <div className={styles.wrapper}>
     <a href={props.src}>
-      <ImageWrapper>
-        <img src={props.src} alt={props.description} />
-      </ImageWrapper>
+      <div>
+        <img className={styles.image} src={props.src} alt={props.description} />
+      </div>
     </a>
 
-    <Text>
+    <div className={styles.text}>
       <em>{props.description}</em>
-    </Text>
-  </Wrapper>
+    </div>
+  </div>
 );

@@ -1,54 +1,8 @@
 import { useRouter } from 'next/router';
 import Link from 'next/link';
 import Head from 'next/head';
-import { GlobalStyles } from './GlobalStyles';
-import styled from 'styled-components';
 import Script from 'next/script';
-
-const Body = styled.div`
-  padding: 30px 0 100px;
-`;
-
-const Main = styled.main`
-  display: flex;
-`;
-
-const Content = styled.div`
-  width: 50%;
-  flex: 0 0 auto;
-  position: relative;
-
-  @media (max-width: 1310px) {
-    width: 62.5%;
-  }
-
-  @media (max-width: 1150px) {
-    width: 75%;
-  }
-
-  @media (max-width: 980px) {
-    width: 100%;
-  }
-`;
-
-const Header = styled.header`
-  display: flex;
-
-  @media print {
-    display: none;
-  }
-`;
-
-const Breadcrumbs = styled.strong`
-  flex: 1 1 auto;
-  font-size: 18px;
-  font-weight: 400;
-  font-style: italic;
-
-  @media (max-width: 590px) {
-    font-size: 16px;
-  }
-`;
+import styles from './PageLayout.module.css';
 
 type Props = React.PropsWithChildren<{
   title: string;
@@ -78,9 +32,7 @@ export const PageLayout = (props: Props) => {
 
       <Script src="/metrika.js" strategy="afterInteractive" />
 
-      <GlobalStyles />
-
-      <Body>
+      <div className={styles.body}>
         {/* Metrika */}
         <noscript>
           <div>
@@ -88,8 +40,8 @@ export const PageLayout = (props: Props) => {
           </div>
         </noscript>
 
-        <Header>
-          <Breadcrumbs>
+        <header className={styles.header}>
+          <strong className={styles.breadcrumbs}>
             {router.pathname === '/' ? (
               name
             ) : (
@@ -100,13 +52,13 @@ export const PageLayout = (props: Props) => {
                 &nbsp;/&nbsp;{props.title}
               </>
             )}
-          </Breadcrumbs>
-        </Header>
+          </strong>
+        </header>
 
-        <Main>
-          <Content>{props.children}</Content>
-        </Main>
-      </Body>
+        <main className={styles.main}>
+          <div className={styles.content}>{props.children}</div>
+        </main>
+      </div>
     </>
   );
 };
