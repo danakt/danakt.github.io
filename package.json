@@ -4,8 +4,7 @@
   "description": "danakt.com website",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "deploy": "next build && gh-pages -t -d out -b master"
+    "build": "next build"
   },
   "repository": {
     "type": "git",
@@ -17,7 +16,6 @@
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "gh-pages": "^6.3.0",
     "typescript": "~5.9.3"
   },
   "dependencies": {
