@@ -85,10 +85,9 @@ export const PageLayout = (props: Props) => {
         <meta name="twitter:description" content="" />
         <meta name="twitter:site" content="@danakt_frost" />
         <meta name="twitter:image:src" content={ogImage} />
-
-        {/* Metrika */}
-        <Script src="/metrika.js" />
       </Head>
+
+      <Script src="/metrika.js" strategy="afterInteractive" />
 
       <GlobalStyles />
 
@@ -106,8 +105,8 @@ export const PageLayout = (props: Props) => {
               name
             ) : (
               <>
-                <Link href="/">
-                  <a className="always-fresh">{name}</a>
+                <Link href="/" className="always-fresh">
+                  {name}
                 </Link>
                 &nbsp;/&nbsp;{props.title}
               </>

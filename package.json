@@ -3,10 +3,9 @@
   "version": "4.0.0",
   "description": "danakt.com website",
   "scripts": {
-    "dev": "next",
-    "start": "next start",
+    "dev": "next dev",
     "build": "next build",
-    "deploy": "rimraf ./.next && next build && next export && gh-pages -t -d ./out -b master"
+    "deploy": "next build && gh-pages -t -d out -b master"
   },
   "repository": {
     "type": "git",
@@ -15,18 +14,19 @@
   "author": "Danakt Frost",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^13.11.0",
-    "@types/react": "^16.9.32",
-    "@types/styled-components": "4.1.8",
-    "babel-plugin-styled-components": "^1.10.7",
-    "gh-pages": "^2.2.0",
-    "rimraf": "^3.0.2",
-    "typescript": "^4.5.4"
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "gh-pages": "^6.3.0",
+    "typescript": "~5.9.3"
   },
   "dependencies": {
-    "next": "^12.0.4",
-    "react": "^18.2.0",
-    "react-dom": "^16.13.1",
-    "styled-components": "^5.0.1"
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "styled-components": "^6.7.0"
+  },
+  "engines": {
+    "node": ">=20.9"
   }
 }
