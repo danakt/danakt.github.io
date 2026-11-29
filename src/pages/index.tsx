@@ -35,15 +35,9 @@ export default function Index() {
             Мои контакты
           </Heading>
 
-          <ul>
-            <li>
-              <a href="https://t.me/danakt">Телеграм</a>&nbsp;— лучший способ со&nbsp;мной связаться;
-            </li>
-
-            <li>
-              Или можно отправить сообщение на&nbsp;почту: <a href="mailto:danakt@protonmail.com">danakt@protonmail.com</a>.
-            </li>
-          </ul>
+          <p>
+            Telegram: <a href="https://t.me/danakt">@danakt</a>&nbsp;<em>— лучший способ со&nbsp;мной связаться.</em>
+          </p>
         </div>
       </noindex>
     </PageLayout>
