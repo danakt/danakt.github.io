@@ -126,6 +126,10 @@ p {
   margin-top: 1.25rem;
 }
 
+p, li {
+  text-wrap: pretty;
+}
+
 /* Lists */
 
 ul {
