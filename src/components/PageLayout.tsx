@@ -41,7 +41,7 @@ export const PageLayout = (props: Props) => {
         </noscript>
 
         <header className={styles.header}>
-          <strong className={styles.breadcrumbs}>
+          <nav className={`${styles.breadcrumbs} sans-serif`} aria-label="Навигация">
             {router.pathname === '/' ? (
               name
             ) : (
@@ -49,10 +49,10 @@ export const PageLayout = (props: Props) => {
                 <Link href="/" className="always-fresh">
                   {name}
                 </Link>
-                &nbsp;/&nbsp;{props.title}
+                &nbsp;/&nbsp;<span aria-current="page">{props.title}</span>
               </>
             )}
-          </strong>
+          </nav>
         </header>
 
         <main className={styles.main}>

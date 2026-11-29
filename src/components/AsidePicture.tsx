@@ -2,19 +2,19 @@ import styles from './AsidePicture.module.css';
 
 type Props = {
   src: string;
+  width: number;
+  height: number;
   description?: string;
 };
 
 export const AsidePicture = (props: Props) => (
-  <div className={styles.wrapper}>
-    <a href={props.src}>
-      <div>
-        <img className={styles.image} src={props.src} alt={props.description} />
-      </div>
-    </a>
+  <figure className={styles.wrapper}>
+    <img className={styles.image} src={props.src} width={props.width} height={props.height} alt={props.description} />
 
-    <div className={styles.text}>
-      <em>{props.description}</em>
-    </div>
-  </div>
+    {props.description != null && (
+      <figcaption className={styles.text}>
+        <em>{props.description}</em>
+      </figcaption>
+    )}
+  </figure>
 );

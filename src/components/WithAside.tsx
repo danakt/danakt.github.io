@@ -8,6 +8,6 @@ type Props = PropsWithChildren<{
 export const WithAside = (props: Props) => (
   <div className={styles.wrapper}>
     {props.children}
-    <div className={`${styles.aside} sans-serif`}>{props.aside}</div>
+    <aside className={`${styles.aside} sans-serif`}>{props.aside}</aside>
   </div>
 );
