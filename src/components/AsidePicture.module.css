@@ -1,4 +1,4 @@
-@media (max-width: 1150px) {
+@media (max-width: 71.875em) {
   .wrapper {
     display: flex;
   }
@@ -6,21 +6,21 @@
 
 .image {
   display: block;
-  width: 130px;
+  width: 8.125rem;
   height: auto;
-  margin-bottom: 11px;
+  margin-bottom: 0.6875rem;
 }
 
-@media (max-width: 1150px) {
+@media (max-width: 71.875em) {
   .image {
     margin-bottom: auto;
-    width: 100px;
+    width: 6.25rem;
   }
 }
 
-@media (max-width: 1150px) {
+@media (max-width: 71.875em) {
   .text {
-    padding: 5px 0;
-    margin-left: 12px;
+    padding: 0.3125rem 0;
+    margin-left: 0.75rem;
   }
 }
