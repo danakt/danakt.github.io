@@ -8,8 +8,8 @@ export default function Index() {
     <PageLayout title="Да это же Данакт">
       <Heading>Привет!</Heading>
 
-      <WithAside aside={<AsidePicture src="/me2016.jpg" width={300} height={400} description="Это я в 2016" />}>
-        <p>Меня зовут Данакт, я в общем-то программист.</p>
+      <WithAside aside={<AsidePicture src="/me2016.jpg" width={300} height={400} description="Это я в&nbsp;2016" />}>
+        <p>Меня зовут Данакт, я&nbsp;в&nbsp;общем-то программист.</p>
       </WithAside>
 
       <Heading level={2} size={1}>
@@ -17,16 +17,15 @@ export default function Index() {
       </Heading>
 
       <p>
-        Я купил домены{' '}
+        Я&nbsp;купил домены{' '}
         <a href="https://danakt.com" className="always-fresh">
           danakt.com
         </a>{' '}
-        и{' '}
-        <a href="https://danakt.ru" className="always-fresh">
+        и&nbsp;<a href="https://danakt.ru" className="always-fresh">
           danakt.ru
         </a>
-        , чтобы их никто не занял вместо меня. А коли купил, надо чтобы что-то здесь было. Ну и еще для того, чтобы здесь
-        были мои контакты.
+        , чтобы их никто не&nbsp;занял вместо меня. А&nbsp;коли купил, надо чтобы что-то здесь было.
+        Ну&nbsp;и&nbsp;ещё для того, чтобы здесь были мои контакты.
       </p>
 
       {/* noindex — для Яндекса, data-nosnippet — для Google */}
@@ -38,11 +37,11 @@ export default function Index() {
 
           <ul>
             <li>
-              <a href="https://t.me/danakt">Телеграм</a> — лучший способ со мной связаться;
+              <a href="https://t.me/danakt">Телеграм</a>&nbsp;— лучший способ со&nbsp;мной связаться;
             </li>
 
             <li>
-              Или можно отправить сообщение на почту: <a href="mailto:danakt@protonmail.com">danakt@protonmail.com</a>.
+              Или можно отправить сообщение на&nbsp;почту: <a href="mailto:danakt@protonmail.com">danakt@protonmail.com</a>.
             </li>
           </ul>
         </div>
