@@ -27,6 +27,10 @@ img {
 
 /* Base */
 
+:root {
+  color-scheme: light dark;
+}
+
 body {
   max-width: 91.25rem;
   padding: 0 1.875rem;
@@ -69,14 +73,15 @@ a:visited {
 
 @media (prefers-color-scheme: dark) {
   a:visited {
-    background-image: linear-gradient(rgba(146, 54, 149, 0.3), rgba(146, 54, 149, 0.3));
+    color: #bd53c1;
+    background-image: linear-gradient(rgba(189, 83, 193, 0.3), rgba(189, 83, 193, 0.3));
   }
 }
 
 a,
 a.always-fresh {
-  color: #428bca;
-  background-image: linear-gradient(rgba(66, 139, 202, 0.13), rgba(66, 139, 202, 0.13));
+  color: #3379b6;
+  background-image: linear-gradient(rgba(51, 121, 182, 0.13), rgba(51, 121, 182, 0.13));
 }
 
 @media (prefers-color-scheme: dark) {
@@ -90,14 +95,15 @@ a.always-fresh {
 a:active, a.always-fresh:active,
 a:hover, a.always-fresh:hover,
 a:focus, a.always-fresh:focus {
-  color: rgb(255, 0, 0);
-  background-image: linear-gradient(rgba(255, 0, 0, 0.13), rgba(255, 0, 0, 0.13));
+  color: #eb0000;
+  background-image: linear-gradient(rgba(235, 0, 0, 0.13), rgba(235, 0, 0, 0.13));
 }
 
 @media (prefers-color-scheme: dark) {
   a:active, a.always-fresh:active,
   a:hover, a.always-fresh:hover,
   a:focus, a.always-fresh:focus {
+    color: #ff0000;
     background-image: linear-gradient(rgba(255, 0, 0, 0.3), rgba(255, 0, 0, 0.3));
   }
 }
