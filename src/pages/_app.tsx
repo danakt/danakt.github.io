@@ -5,7 +5,7 @@ import '../styles/globals.css';
 const ptSerif = PT_Serif({
   weight: ['400', '700'],
   style: ['normal', 'italic'],
-  subsets: ['cyrillic'],
+  subsets: ['cyrillic', 'latin'],
   display: 'swap',
   fallback: ['Times', 'serif'],
 });

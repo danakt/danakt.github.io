@@ -32,6 +32,7 @@
 
 .header {
   display: flex;
+  align-items: baseline;
 }
 
 @media print {
@@ -50,5 +51,17 @@
 @media (max-width: 36.875em) {
   .breadcrumbs {
     font-size: 1rem;
+  }
+}
+
+.lang {
+  flex: 0 0 auto;
+  margin-left: 1.25rem;
+  font-size: 1rem;
+}
+
+@media (max-width: 36.875em) {
+  .lang {
+    font-size: 0.875rem;
   }
 }

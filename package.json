@@ -4,7 +4,7 @@
   "description": "danakt.com website",
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/og.mjs"
+    "build": "next build && node scripts/og.mjs && cp out/en.html out/en/index.html"
   },
   "repository": {
     "type": "git",

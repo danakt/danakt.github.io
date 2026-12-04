@@ -1,7 +1,15 @@
-.date {
-  margin-left: 0.5em;
+.date,
+.note {
   font-size: 0.8em;
   font-style: italic;
   white-space: nowrap;
   opacity: 0.65;
+}
+
+.date {
+  margin-left: 0.5em;
+}
+
+.note {
+  margin-left: 0.25em;
 }
