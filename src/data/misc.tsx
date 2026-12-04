@@ -50,7 +50,7 @@ export const misc: MiscSection[] = [
     items: [
       {
         title: { ru: 'Данакт FAQ', en: 'Danakt FAQ' },
-        href: '/danakt',
+        href: '/danakt/',
         description: {
           ru: 'наиболее часто задаваемые вопросы про моё имя',
           en: 'the most frequently asked questions about my name',

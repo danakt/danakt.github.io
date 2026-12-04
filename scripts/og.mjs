@@ -134,7 +134,9 @@ for await (const file of htmlFiles(OUT_DIR)) {
   const svg = await satori(template(typograph(decode(match[1]))), { width: WIDTH, height: HEIGHT, fonts: loadedFonts });
   const png = new Resvg(svg, { fitTo: { mode: 'width', value: WIDTH } }).render().asPng();
 
-  const target = join(OUT_DIR, 'og', `${relative(OUT_DIR, file).replace(/\.html$/, '')}.png`);
+  // misc/index.html → og/misc.png, the root index.html → og/index.png
+  const page = relative(OUT_DIR, file).replace(/\.html$/, '').replace(/\/index$/, '');
+  const target = join(OUT_DIR, 'og', `${page}.png`);
   await mkdir(dirname(target), { recursive: true });
   await writeFile(target, png);
   console.log(`og: ${target}`);

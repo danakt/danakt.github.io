@@ -8,8 +8,11 @@ export const langs: Lang[] = ['ru', 'en'];
 export const langFromPath = (pathname: string): Lang =>
   pathname === '/en' || pathname.startsWith('/en/') ? 'en' : 'ru';
 
-/** Home page of a language; /en/ ends with a slash because GitHub Pages serves it from en/index.html */
-export const homePath = (lang: Lang) => (lang === 'en' ? '/en/' : '/');
+/** Route of a language's home page */
+export const homePath = (lang: Lang) => (lang === 'en' ? '/en' : '/');
+
+/** Public path of a route: pages are exported with a trailing slash (see next.config.ts) */
+export const pagePath = (route: string) => (route === '/' ? '/' : `${route}/`);
 
 /**
  * Pages that exist in both languages: Russian path → English path.
@@ -31,8 +34,8 @@ export const pageVersions = (pathname: string): Partial<Record<Lang, string>> =>
   return ru == null ? { en: pathname } : { ru, en: pathname };
 };
 
-/** Public URL of a route; the English home is served as a directory */
-export const pageUrl = (pathname: string) => `https://danakt.com${pathname === '/en' ? '/en/' : pathname === '/' ? '' : pathname}`;
+/** Public URL of a route */
+export const pageUrl = (route: string) => `https://danakt.com${route === '/' ? '' : pagePath(route)}`;
 
 /** Text in both languages, or the same text for both */
 export type Localized<T = ReactNode> = T | Record<Lang, T>;

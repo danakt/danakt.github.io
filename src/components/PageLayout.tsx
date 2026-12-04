@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Head from 'next/head';
 import Script from 'next/script';
 import styles from './PageLayout.module.css';
-import { homePath, langFromPath, langs, pageUrl, pageVersions, ui } from '../i18n';
+import { homePath, langFromPath, langs, pagePath, pageUrl, pageVersions, ui } from '../i18n';
 
 type Props = React.PropsWithChildren<{
   title: string;
@@ -61,7 +61,7 @@ export const PageLayout = (props: Props) => {
 
         <header className={styles.header}>
           <nav className={`${styles.breadcrumbs} sans-serif`} aria-label={ui.navigation[lang]}>
-            {router.pathname === '/' || router.pathname === '/en' ? (
+            {router.pathname === home ? (
               name
             ) : (
               <>
@@ -74,7 +74,7 @@ export const PageLayout = (props: Props) => {
           </nav>
 
           {/* Full page load: the other language is a separate tree of pages */}
-          <a href={otherPath === '/en' ? '/en/' : otherPath} hrefLang={otherLang} lang={otherLang} className={`${styles.lang} always-fresh sans-serif`}>
+          <a href={pagePath(otherPath)} hrefLang={otherLang} lang={otherLang} className={`${styles.lang} always-fresh sans-serif`}>
             {ui.switchTo[otherLang]}
           </a>
         </header>
